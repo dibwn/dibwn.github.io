@@ -1,44 +1,417 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ✏️ EDIT: your name -->
+  <title>Your Name | SCST1133 Data Engineering E-Portfolio</title>
+  <meta name="description" content="Data Engineering e-portfolio for SCST1133 Data Engineering Ecosystem, Faculty of Computing, Universiti Teknologi Malaysia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
+
+<!--
+  HOW TO EDIT
+  - Search for "✏️ EDIT" to find every spot to change.
+  - Text in [square brackets] is a prompt: replace it with your own words.
+  - Put images in the "images" folder using the exact file names shown.
+    File names are case-sensitive on GitHub Pages.
+-->
+
+  <!-- ================= NAV ================= -->
+  <header class="nav">
+    <div class="wrap">
+      <!-- ✏️ EDIT: your GitHub username -->
+      <a href="#home" class="brand">dibwn<span>.github.io</span></a>
+      <button class="menu-btn" aria-label="Open menu" onclick="document.querySelector('.nav ul').classList.toggle('open')">Menu</button>
+      <ul>
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#journey">Learning Journey</a></li>
+        <li><a href="#work">Selected Work</a></li>
+        <li><a href="#summary">Learning Summary</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ul>
+    </div>
   </header>
 
+  <!-- ================= A. HOME ================= -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div>
+        <!-- REQUIRED by the rubric: official UTM Faculty of Computing logo.
+             Save it as images/utm-fc-logo.png. Do not stretch or recolour it. -->
+        <img class="fc-logo" src="images/utm-fc-logo.png" alt="UTM Faculty of Computing logo"
+             onerror="this.outerHTML='<span class=&quot;fc-logo-ph&quot;>add images/utm-fc-logo.png</span>'" />
+        <br />
+        <span class="tag">SCST1133 · Data Engineering Ecosystem</span>
+        <!-- ✏️ EDIT: your name. The <em> part shows in teal. -->
+        <h1>Hi, I'm <em>Your Name</em>.</h1>
+        <!-- ✏️ EDIT: professional headline -->
+        <p class="lead">Data Engineering student at UTM, learning to build the systems that turn raw data into decisions.</p>
+        <div class="btns">
+          <a href="#work" class="btn primary">See my work</a>
+          <a href="#journey" class="btn">My learning journey</a>
+        </div>
+        <div class="links-row">
+          <!-- ✏️ EDIT: your links. Never add your phone number or home address. -->
+          <a href="https://github.com/dibwn" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:yourname@graduate.utm.my">Email</a>
+        </div>
+      </div>
+      <div class="photo-card">
+        <div class="photo">
+          <!-- ✏️ EDIT: save a professional photo as images/profile-photo.jpg -->
+          <img src="images/profile-photo.jpg" alt="Profile photo of Your Name" onerror="this.remove()" />
+          <span class="initials">YN</span>
+        </div>
+        <div class="photo-caption"><span>// Faculty of Computing, UTM</span><span>2026/2027</span></div>
+      </div>
+    </div>
+  </section>
+
   <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
+    <!-- ================= A. PROFESSIONAL PROFILE ================= -->
+    <section id="profile" class="reveal">
+      <div class="wrap">
+        <div class="sec-head"><span class="num">01</span><h2>Professional Profile</h2><span class="rule"></span></div>
+        <div class="about-grid">
+          <div class="card">
+            <!-- ✏️ EDIT: 2–3 short paragraphs in your own words -->
+            <p>I am a first-year student in the Bachelor of Computer Science (Data Engineering) programme at Universiti Teknologi Malaysia. [What got you interested in data engineering?]</p>
+            <p>This semester I've been building foundations in computing, data tools and the data engineering lifecycle, and learning how data teams work together in industry.</p>
+            <p>[What kind of work do you want to do after graduating? e.g. building data pipelines, cloud data platforms, analytics engineering.]</p>
+          </div>
+          <div class="card">
+            <ul class="facts">
+              <!-- ✏️ EDIT -->
+              <li><b>Programme</b><span>BSc Computer Science (Data Engineering) with Honours</span></li>
+              <li><b>University</b><span>Universiti Teknologi Malaysia</span></li>
+              <li><b>Year</b><span>Year 1 · Session 2026/2027</span></li>
+              <li><b>Role</b><span>[e.g. Committee member, club or society]</span></li>
+              <li><b>Skills</b><span>[e.g. Python, HTML/CSS, Git, Figma]</span></li>
+              <li><b>Interests</b><span>[e.g. Data pipelines, automation, AI]</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="about-extra">
+          <div class="card">
+            <h3>Education</h3>
+            <!-- ✏️ EDIT -->
+            <ul class="list-tight">
+              <li>2026 – Present · BSc Computer Science (Data Engineering), UTM</li>
+              <li>[Year – Year] · [Foundation / Matriculation / STPM], [Institution]</li>
+              <li>[Year – Year] · SPM, [School]</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Certificates, workshops &amp; leadership</h3>
+            <!-- ✏️ EDIT: recommended by the rubric. Delete lines you don't have. -->
+            <ul class="list-tight">
+              <li>[Certificate or online course, e.g. Google Data Analytics, Coursera]</li>
+              <li>[Workshop or talk attended]</li>
+              <li>[Leadership, volunteering or award]</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
+    <!-- ================= B. LEARNING JOURNEY ================= -->
+    <section id="journey" class="reveal">
+      <div class="wrap">
+        <div class="sec-head"><span class="num">02</span><h2>Learning Journey</h2><span class="rule"></span></div>
+
+        <div class="clo-row">
+          <div class="clo"><b>CLO1 · Explain</b>Basic IT concepts and their role in data-driven systems, using systems thinking.</div>
+          <div class="clo"><b>CLO2 · Construct</b>A basic data engineering lifecycle using suitable technologies, practices and standards.</div>
+          <div class="clo"><b>CLO3 · Develop</b>A prototype for the data engineering ecosystem, showing ethics and professional responsibility.</div>
+        </div>
+
+        <!-- ✏️ EDIT: 2–3 sentences per theme on what YOU learned. Change the "see" links if your work maps differently. -->
+        <div class="journey">
+          <div class="card">
+            <span class="step">01 / Foundations</span>
+            <h3>Computing concepts &amp; digital tools</h3>
+            <p class="topic">CLO1</p>
+            <p>[What you learned about computers, networks or the tools you started using, e.g. Git and GitHub.]</p>
+            <a class="see" href="#other">See: other evidence →</a>
+          </div>
+          <div class="card">
+            <span class="step">02 / Landscape</span>
+            <h3>Data engineering &amp; the data landscape</h3>
+            <p class="topic">CLO1</p>
+            <p>[How you now understand what data engineers do and how they differ from data analysts and scientists.]</p>
+            <a class="see" href="#talk">See: Industry Talk →</a>
+          </div>
+          <div class="card">
+            <span class="step">03 / Ecosystem</span>
+            <h3>Industry roles, components &amp; collaboration</h3>
+            <p class="topic">CLO1</p>
+            <p>[What you saw about how real teams and systems work together.]</p>
+            <a class="see" href="#visit">See: Industry Visit →</a>
+          </div>
+          <div class="card">
+            <span class="step">04 / Lifecycle</span>
+            <h3>Data acquisition &amp; engineering workflow</h3>
+            <p class="topic">CLO2</p>
+            <p>[How data moves from generation and ingestion to storage, transformation and serving.]</p>
+            <a class="see" href="#video">See: Lifecycle Video →</a>
+          </div>
+          <div class="card">
+            <span class="step">05 / Responsibility</span>
+            <h3>Management, governance &amp; ethics</h3>
+            <p class="topic">CLO2 · CLO3</p>
+            <p>[What you learned about data quality, privacy, consent and responsible data use.]</p>
+            <a class="see" href="#acquisition">See: Data Acquisition →</a>
+          </div>
+          <div class="card">
+            <span class="step">06 / Innovation</span>
+            <h3>Emerging areas &amp; design thinking</h3>
+            <p class="topic">CLO3</p>
+            <p>[How design thinking helped you go from a user problem to a prototype.]</p>
+            <a class="see" href="#figma">See: Design Thinking &amp; Figma →</a>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
+    <!-- ================= C + D. SELECTED WORK & REFLECTION ================= -->
+    <section id="work" class="reveal">
+      <div class="wrap">
+        <div class="sec-head"><span class="num">03</span><h2>Selected Work &amp; Reflection</h2><span class="rule"></span></div>
+
+        <nav class="subnav" aria-label="Artifacts">
+          <a href="#figma">Design Thinking &amp; Figma</a>
+          <a href="#talk">Industry Talk</a>
+          <a href="#visit">Industry Visit</a>
+          <a href="#video">Lifecycle Video</a>
+          <a href="#acquisition">Data Acquisition</a>
+          <a href="#other">Other Evidence</a>
+        </nav>
+
+        <!-- Each artifact has the 5 reflection parts the rubric asks for:
+             contribution, concept learned, challenge/decision, CLO evidence, next improvement.
+             Write analysis, not a list of steps. -->
+
+        <!-- ---------- 1. Design Thinking & Figma ---------- -->
+        <article class="card project" id="figma">
+          <div class="media">
+            <!-- ✏️ EDIT: images/figma-prototype.png -->
+            <img src="images/figma-prototype.png" alt="Screenshot of my Figma prototype" onerror="this.remove()" />
+            <span class="ph">add images/figma-prototype.png</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>CLO3</span><span class="w">Group project</span></div>
+            <h3>Design Thinking and Figma Prototype</h3>
+            <p class="desc">[Problem: who had the problem and what it was. Idea: your solution. Prototype: what the Figma screens show.]</p>
+            <div class="project-wrap">
+              <details open><summary>Contribution &amp; purpose</summary><p>[What YOU did, e.g. user interviews, the persona, designing the dashboard screen.]</p></details>
+              <details><summary>Concept learned &amp; applied</summary><p>[e.g. the five design thinking stages, and how the data shown in the app would be collected and stored.]</p></details>
+              <details><summary>Challenge &amp; decision</summary><p>[A real decision you made, e.g. cutting features after user feedback, and why.]</p></details>
+              <details><summary>CLO evidence</summary><p>[How this shows CLO3: developing a prototype that considers the data lifecycle, ethics and users' privacy.]</p></details>
+              <details><summary>Next improvement</summary><p>[One specific improvement, e.g. test with 5 more users, or add a real data source.]</p></details>
+            </div>
+            <div class="links">
+              <a href="https://www.figma.com/" target="_blank" rel="noopener">Open Figma prototype →</a>
+            </div>
+            <p class="credits">Group: [Group name] · [Members]</p>
+          </div>
+        </article>
+
+        <!-- ---------- 2. Industry Talk ---------- -->
+        <article class="card project" id="talk">
+          <div class="media">
+            <!-- ✏️ EDIT: images/industry-talk-poster.jpg -->
+            <img src="images/industry-talk-poster.jpg" alt="Poster summarising the industry talk on creative thinking" onerror="this.remove()" />
+            <span class="ph">add images/industry-talk-poster.jpg</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>CLO1</span><span class="w">Assignment 1</span></div>
+            <h3>Industry Talk: Creative Thinking</h3>
+            <!-- ✏️ EDIT: check the speaker, date and topic match your talk -->
+            <p class="desc">Poster and report on Dr Zahari Othman's talk on creative thinking (3 Nov 2026), and how those thinking skills apply to data engineering work.</p>
+            <div class="project-wrap">
+              <details open><summary>Contribution &amp; purpose</summary><p>[What you produced and which part was yours.]</p></details>
+              <details><summary>Concept learned &amp; applied</summary><p>[A key lesson from the talk and where it fits in data engineering practice, e.g. problem framing before building a pipeline.]</p></details>
+              <details><summary>Challenge &amp; decision</summary><p>[e.g. deciding what to leave out to keep the poster readable.]</p></details>
+              <details><summary>CLO evidence</summary><p>[How this shows CLO1: explaining concepts and their role in data-driven systems using systems thinking.]</p></details>
+              <details><summary>Next improvement</summary><p>[e.g. add a worked example linking the talk to a real data problem.]</p></details>
+            </div>
+            <div class="links">
+              <a href="assets/industry-talk-report.pdf" target="_blank" rel="noopener">Read the report (PDF) →</a>
+            </div>
+            <p class="credits">Group: [Group name] · [Members]</p>
+          </div>
+        </article>
+
+        <!-- ---------- 3. Industry Visit ---------- -->
+        <article class="card project" id="visit">
+          <div class="media">
+            <!-- ✏️ EDIT: images/industry-visit.jpg. Only use photos you're allowed to publish. -->
+            <img src="images/industry-visit.jpg" alt="Approved photo from the industry visit" onerror="this.remove()" />
+            <span class="ph">add images/industry-visit.jpg</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>CLO1</span><span class="w">Industry visit</span></div>
+            <h3>Industry Visit: [Company or organisation]</h3>
+            <p class="desc">[Where you went, when, and what you observed about their data systems and teams.]</p>
+            <div class="project-wrap">
+              <details open><summary>Contribution &amp; purpose</summary><p>[Your part in the report or video.]</p></details>
+              <details><summary>Concept learned &amp; applied</summary><p>[e.g. the roles you met, the tools they use, how data flows through the organisation.]</p></details>
+              <details><summary>Challenge &amp; decision</summary><p>[Something that surprised you or changed what you expected.]</p></details>
+              <details><summary>CLO evidence</summary><p>[How this shows CLO1: seeing the ecosystem and its components in a real setting.]</p></details>
+              <details><summary>Next improvement</summary><p>[A skill you now want to build because of the visit.]</p></details>
+            </div>
+            <div class="links">
+              <a href="assets/industry-visit-report.pdf" target="_blank" rel="noopener">Read the report (PDF) →</a>
+            </div>
+            <p class="credits">Group: [Group name] · [Members]</p>
+          </div>
+        </article>
+
+        <!-- ---------- 4. Lifecycle Video ---------- -->
+        <article class="card project" id="video">
+          <div class="media">
+            <!-- ✏️ EDIT: images/lifecycle-video.jpg (a thumbnail or storyboard frame) -->
+            <img src="images/lifecycle-video.jpg" alt="Thumbnail of the Data Engineering Lifecycle video" onerror="this.remove()" />
+            <span class="ph">add images/lifecycle-video.jpg</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>CLO2</span><span class="w">Group video</span></div>
+            <h3>Video: Data Engineering Lifecycle</h3>
+            <p class="desc">[A one-line summary of your case study and how the video walks through generation, ingestion, storage, transformation and serving.]</p>
+            <div class="project-wrap">
+              <details open><summary>Contribution &amp; purpose</summary><p>[e.g. scripting, storyboard, editing, voice-over.]</p></details>
+              <details><summary>Concept learned &amp; applied</summary><p>[Explain one lifecycle decision in your case study, e.g. why batch instead of streaming ingestion.]</p></details>
+              <details><summary>Challenge &amp; decision</summary><p>[e.g. keeping it short without losing technical accuracy.]</p></details>
+              <details><summary>CLO evidence</summary><p>[How this shows CLO2: constructing a basic lifecycle with suitable technologies and practices.]</p></details>
+              <details><summary>Next improvement</summary><p>[e.g. add the undercurrents: security, data management, orchestration.]</p></details>
+            </div>
+            <div class="links">
+              <a href="https://youtube.com/" target="_blank" rel="noopener">Watch on YouTube →</a>
+              <a href="assets/lifecycle-storyboard.pdf" target="_blank" rel="noopener">Storyboard / slides →</a>
+            </div>
+            <p class="credits">Group: [Group name] · [Members]</p>
+          </div>
+        </article>
+
+        <!-- ---------- 5. Data Acquisition ---------- -->
+        <article class="card project" id="acquisition">
+          <div class="media">
+            <!-- ✏️ EDIT: images/data-acquisition.png (a chart, table or screenshot of your output) -->
+            <img src="images/data-acquisition.png" alt="Output from my data acquisition work" onerror="this.remove()" />
+            <span class="ph">add images/data-acquisition.png</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>CLO2</span><span class="w">Data work</span></div>
+            <h3>Data Acquisition: [Dataset name]</h3>
+            <p class="desc">[Dataset, how you collected it (API, web scraping, survey, open data), the tools you used, and the output.]</p>
+            <div class="project-wrap">
+              <details open><summary>Contribution &amp; purpose</summary><p>[What you collected and why.]</p></details>
+              <details><summary>Concept learned &amp; applied</summary><p>[Data quality checks you did, e.g. missing values, duplicates, formats.]</p></details>
+              <details><summary>Challenge &amp; decision</summary><p>[e.g. a data quality problem and how you handled it; licence or privacy limits.]</p></details>
+              <details><summary>CLO evidence</summary><p>[How this shows CLO2: acquisition as the first stage of a working lifecycle.]</p></details>
+              <details><summary>Next improvement</summary><p>[e.g. automate the collection with a Python script on a schedule.]</p></details>
+            </div>
+            <div class="links">
+              <a href="https://github.com/dibwn" target="_blank" rel="noopener">Dataset / notebook →</a>
+            </div>
+            <p class="credits">Data source: [name, link and licence]</p>
+          </div>
+        </article>
+
+        <!-- ---------- 6. Other selected evidence ---------- -->
+        <article class="card project" id="other">
+          <div class="media">
+            <!-- ✏️ EDIT: images/other-evidence.jpg -->
+            <img src="images/other-evidence.jpg" alt="Evidence from another course activity" onerror="this.remove()" />
+            <span class="ph">add images/other-evidence.jpg</span>
+          </div>
+          <div class="body">
+            <div class="meta"><span>CLO1</span><span class="w">Presentation / activity</span></div>
+            <h3>[Presentation or activity, e.g. PC assembly, final presentation]</h3>
+            <p class="desc">[What it was and what you produced.]</p>
+            <div class="project-wrap">
+              <details open><summary>Contribution &amp; purpose</summary><p>[Your part.]</p></details>
+              <details><summary>Concept learned &amp; applied</summary><p>[The concept, tool or practice involved.]</p></details>
+              <details><summary>Challenge &amp; decision</summary><p>[One meaningful challenge.]</p></details>
+              <details><summary>CLO evidence</summary><p>[Which CLO and why.]</p></details>
+              <details><summary>Next improvement</summary><p>[One specific next step.]</p></details>
+            </div>
+            <div class="links">
+              <a href="assets/presentation-slides.pdf" target="_blank" rel="noopener">View slides →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= E. COURSE LEARNING SUMMARY ================= -->
+    <section id="summary" class="reveal">
+      <div class="wrap">
+        <div class="sec-head"><span class="num">04</span><h2>Course Learning Summary</h2><span class="rule"></span></div>
+        <!-- ✏️ EDIT: your own words, 3–5 sentences each -->
+        <div class="summary-grid">
+          <div class="card">
+            <span class="k">// gained</span>
+            <h3>Knowledge &amp; skills I gained</h3>
+            <p>[The main concepts and tools you can now use or explain.]</p>
+          </div>
+          <div class="card">
+            <span class="k">// changed</span>
+            <h3>How my understanding changed</h3>
+            <p>[What you thought data engineering was at the start of the semester vs. now.]</p>
+          </div>
+          <div class="card">
+            <span class="k">// next</span>
+            <h3>What I want to develop next</h3>
+            <p>[Specific areas, e.g. SQL, cloud platforms, building a small ETL pipeline.]</p>
+          </div>
+        </div>
+        <blockquote>"[One sentence that sums up your semester.]"</blockquote>
+      </div>
+    </section>
+
+    <!-- ================= F. SOURCES & ACKNOWLEDGEMENTS ================= -->
+    <section id="sources" class="reveal">
+      <div class="wrap">
+        <div class="sec-head"><span class="num">05</span><h2>Sources &amp; Acknowledgements</h2><span class="rule"></span></div>
+        <div class="card sources">
+          <h3>Materials and credits</h3>
+          <!-- ✏️ EDIT: credit everything you didn't make yourself -->
+          <ol>
+            <li>SCST1133 Data Engineering Ecosystem course materials, Faculty of Computing, UTM.</li>
+            <li>UTM Faculty of Computing logo © Universiti Teknologi Malaysia, used as required by the course.</li>
+            <li>Group work produced with: [list group members for each artifact].</li>
+            <li>[Datasets, images or references, with links.]</li>
+            <li>Fonts: Sora and JetBrains Mono, Google Fonts (Open Font License).</li>
+          </ol>
+          <h3>Use of digital and AI tools</h3>
+          <!-- ✏️ EDIT: be accurate about how you used AI, following your lecturer's instructions -->
+          <p>[e.g. "I used Claude (Anthropic) to help generate the HTML/CSS layout of this website. All reflections, descriptions and course work are my own, and I reviewed and edited the code myself."]</p>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer><p>© 2026 Your Name</p></footer>
+  <!-- ✏️ EDIT: your name -->
+  <footer>© 2026 Your Name · SCST1133 Data Engineering Ecosystem · Faculty of Computing, UTM</footer>
+
+  <script>
+    // Fade sections in as you scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+    }, { threshold: 0.08 });
+    document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+    // Close mobile menu after tapping a link
+    document.querySelectorAll(".nav ul a").forEach((a) =>
+      a.addEventListener("click", () => document.querySelector(".nav ul").classList.remove("open"))
+    );
+  </script>
 </body>
 </html>
